@@ -1,0 +1,4 @@
+# Copy to .dev.vars and fill in. Keys come from developer.paypal.com > Apps & Credentials.
+PAYPAL_ENV=sandbox
+PAYPAL_CLIENT_ID=
+PAYPAL_CLIENT_SECRET=

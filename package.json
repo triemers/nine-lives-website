@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "dev:api": "vite build && npx wrangler pages dev dist --port 8788 --kv MERCH"
   },
   "dependencies": {
     "front-matter": "^4.0.2",
